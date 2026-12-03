@@ -46,27 +46,32 @@
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="34%">
       <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-rk3566.jpg" alt="自研 RK3566 主控核心板" width="100%" /><br />
-      <b>自研 RK3566 Linux 主控核心板</b><br />
-      <sub>四核 Cortex-A55 · 1 TOPS NPU · 1 GB 内存 · 32 GB microSD</sub>
+      <b>自研 RK3566 主控核心板</b><br />
+      <sub>四核 Cortex-A55 Linux · 1 TOPS NPU · 1 GB 内存 · 32 GB microSD</sub>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="34%">
       <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-at32.jpg" alt="Wonderduck-PWR_V1.0 电源与 AT32 协处理器板" width="100%" /><br />
-      <b>AT32 协处理器与电源管理板 (Wonderduck-PWR_V1.0)</b><br />
-      <sub>实时舵机总线、双 IMU 姿态采集与 7–12 V 直流供电</sub>
+      <b>AT32 协处理器与供电管理板</b><br />
+      <sub>实时舵机总线轮询 · 双 IMU 姿态融合 · 7–12V 宽压输入</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-frame.jpg" alt="双轴支撑铝合金承重框架" width="100%" /><br />
-      <b>双轴支撑金属承重框架</b><br />
-      <sub>硬质铝合金承重结构 + 轴承支撑减少关节虚位</sub>
-    </td>
-    <td align="center" width="50%">
+    <td align="center" width="32%" rowspan="2">
       <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-head.jpg" alt="WonderDuck 多模态头部与颈部总成" width="100%" /><br />
       <b>多模态头部与两轴颈部总成</b><br />
       <sub>800 万像素 IMX219 摄像头 · TOF200C 激光测距 · 喙部开合机构</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="34%">
+      <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-servos.jpg" alt="HX-08LCM 空心杯磁编码总线舵机" width="100%" /><br />
+      <b>HX-08LCM 空心杯磁编码总线舵机</b><br />
+      <sub>磁编码反馈 · 8 kg·cm 扭矩 · 0.06 s/60° · 不锈钢齿轮与金属舵盘</sub>
+    </td>
+    <td align="center" width="34%">
+      <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-frame.jpg" alt="双轴支撑铝合金承重框架" width="100%" /><br />
+      <b>双轴支撑金属承重框架</b><br />
+      <sub>双轴轴承固定减少虚位 · 抗跌落冲击</sub>
     </td>
   </tr>
 </table>
