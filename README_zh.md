@@ -38,7 +38,7 @@
 | **板端主控运行时** | **[Hiwonder/wonderduck](https://github.com/Hiwonder/wonderduck)** | Rust 实时主控守护进程 `robotd`、ONNX 策略推理与传感器驱动 |
 | **Web 控制台 (Studio)** | **[Hiwonder/wonderduck_studio](https://github.com/Hiwonder/wonderduck_studio)** | `:8090` 网页控制台、IMU 标定、舵机调试与 `.onnx` 部署 |
 | **强化学习训练工程** | **[Hiwonder/wonderduck_rl](https://github.com/Hiwonder/wonderduck_rl)** | MuJoCo Warp PPO 训练栈（`mjlab` + `rsl_rl`）、MJCF 与 ONNX 导出 |
-| **在线浏览器仿真器** | **[wonderrl.hiwonder.com.cn](https://wonderrl.hiwonder.com.cn/WonderDuck/Simulator/)** | 浏览器内体验同源策略（[海外英文版](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)） |
+| **在线浏览器仿真器** | **[wonderrl.hiwonder.com.cn](https://wonderrl.hiwonder.com.cn/WonderDuck/Simulator/)** | 浏览器内快速体验内置动作策略（[海外英文版](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)） |
 
 ---
 

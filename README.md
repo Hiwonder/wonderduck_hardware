@@ -38,7 +38,7 @@ Whether you want to print custom-colored outer shells, inspect internal dual-axi
 | **Onboard Control Runtime** | **[Hiwonder/wonderduck](https://github.com/Hiwonder/wonderduck)** | Rust real-time control daemon (`robotd`), ONNX policy runner, servo bus & sensors |
 | **Web Console (Studio)** | **[Hiwonder/wonderduck_studio](https://github.com/Hiwonder/wonderduck_studio)** | Web UI (`:8090`) for calibration, action editing & ONNX deployment |
 | **RL Training Stack** | **[Hiwonder/wonderduck_rl](https://github.com/Hiwonder/wonderduck_rl)** | MuJoCo Warp PPO training (`mjlab` + `rsl_rl`), MJCF model & ONNX export |
-| **Online Simulator** | **[wonderrl.hiwonder.com](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)** | Try trained policies live in your browser ([CN Mirror](https://wonderrl.hiwonder.com.cn/WonderDuck/Simulator/)) |
+| **Online Simulator** | **[wonderrl.hiwonder.com](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)** | Quick browser try-out of built-in policies ([CN Mirror](https://wonderrl.hiwonder.com.cn/WonderDuck/Simulator/)) |
 
 ---
 
