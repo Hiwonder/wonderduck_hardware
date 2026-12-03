@@ -26,7 +26,7 @@ This repository provides the open-source **3D mechanical structural files** and 
 Whether you want to print custom-colored outer shells, inspect internal dual-axis bearing clearances, design custom head/sensor mounts, or build peripheral expansions onto the RK3566 and power distribution boards, every file here matches the production hardware.
 
 > [!TIP]
-> Prefer to jump straight into training and Sim2Real without assembling hardware? WonderDuck also ships **100% pre-assembled and factory-calibrated** from the [Hiwonder Official Store](https://www.hiwonder.com/products/wonderduck).
+> Prefer to jump straight into training and Sim2Real without assembling hardware? WonderDuck also ships **100% pre-assembled and factory-calibrated** from the [Hiwonder Official Store](https://www.hiwonder.com/products/wonderduck) and [Amazon US](https://www.amazon.com/dp/B0HT3L5KDB).
 
 ---
 

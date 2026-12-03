@@ -26,7 +26,7 @@
 无论是自行打印多色个性化外壳、检查双轴支撑关节装配尺寸、二次开发定制头部/外设扩展支架，还是研究 RK3566 主控与电源管理架构，本仓库均提供与出厂量产硬件一致的设计文件。
 
 > [!TIP]
-> 如果你希望直接上手强化学习训练与 Sim-to-Real 部署，WonderDuck **支持成品整机发货（出厂已完成组装与标定，无需自行拼装）**：[天猫官方店购买](https://detail.tmall.com/item.htm?id=1098489279281) · [海外官方商城](https://www.hiwonder.com/products/wonderduck)。
+> 如果你希望直接上手强化学习训练与 Sim-to-Real 部署，WonderDuck **支持成品整机发货（出厂已完成组装与标定，无需自行拼装）**：[天猫官方店购买](https://detail.tmall.com/item.htm?id=1098489279281) · [海外官方商城](https://www.hiwonder.com/products/wonderduck) · [Amazon US](https://www.amazon.com/dp/B0HT3L5KDB)。
 
 ---
 
