@@ -48,30 +48,30 @@ Whether you want to print custom-colored outer shells, inspect internal dual-axi
   <tr>
     <td align="center" width="34%">
       <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-rk3566.jpg" alt="RK3566 Core Board" width="100%" /><br />
-      <b>In-House RK3566 Core Controller</b><br />
-      <sub>Quad-core Cortex-A55 Linux · 1 TOPS NPU · 1 GB RAM · 32 GB microSD</sub>
+      <sub><b>RK3566 Core Controller</b></sub><br />
+      <sub>Quad-core A55 · 1 TOPS NPU · 1 GB RAM</sub>
     </td>
     <td align="center" width="34%">
       <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-at32.jpg" alt="Wonderduck-PWR_V1.0 AT32 Board" width="100%" /><br />
-      <b>AT32 Co-Processor &amp; Power Board</b><br />
-      <sub>High-frequency servo bus polling, dual IMU sampling &amp; 7–12 V DC power</sub>
+      <sub><b>AT32 Co-Processor &amp; Power</b></sub><br />
+      <sub>Real-time bus · dual IMU · 7–12 V DC</sub>
     </td>
     <td align="center" width="32%" rowspan="2">
       <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-head.jpg" alt="WonderDuck Head & Neck Assembly" width="100%" /><br />
-      <b>Sensor-Packed Head &amp; 2-Axis Neck</b><br />
-      <sub>8 MP IMX219 MIPI camera · TOF200C ranging · dual-axis neck &amp; beak</sub>
+      <sub><b>Head &amp; 2-Axis Neck Assembly</b></sub><br />
+      <sub>8 MP IMX219 · TOF200C · motorized beak</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="34%">
       <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-servos.jpg" alt="HX-08LCM Coreless Magnetic Encoder Bus Servo" width="100%" /><br />
-      <b>HX-08LCM Coreless Bus Servos</b><br />
-      <sub>Magnetic encoder · 8 kg·cm torque · 0.06 s/60° · stainless steel gears</sub>
+      <sub><b>HX-08LCM Coreless Servos</b></sub><br />
+      <sub>Magnetic encoder · 8 kg·cm · 0.06 s/60°</sub>
     </td>
     <td align="center" width="34%">
       <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-frame.jpg" alt="Dual-Axis Aluminum Alloy Frame" width="100%" /><br />
-      <b>Dual-Axis Aluminum Alloy Frame</b><br />
-      <sub>Dual-bearing joint mounts &amp; metal horns for minimal backlash</sub>
+      <sub><b>Dual-Axis Alloy Frame</b></sub><br />
+      <sub>Dual bearings · metal servo horns</sub>
     </td>
   </tr>
 </table>
