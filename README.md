@@ -64,8 +64,8 @@ Whether you want to print custom-colored outer shells, inspect internal dual-axi
   </tr>
   <tr>
     <td align="center" width="34%">
-      <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-servos.jpg" alt="HX-08LCM Coreless Magnetic Encoder Bus Servo" width="100%" /><br />
-      <sub><b>HX-08LCM Coreless Servos</b></sub><br />
+      <a href="https://www.hiwonder.com/products/hx-08lcm"><img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-servos.jpg" alt="HX-08LCM Coreless Magnetic Encoder Bus Servo" width="100%" /></a><br />
+      <sub><b><a href="https://www.hiwonder.com/products/hx-08lcm">HX-08LCM Coreless Servos</a></b></sub><br />
       <sub>Magnetic encoder · 8 kg·cm · 0.06 s/60°</sub>
     </td>
     <td align="center" width="34%">
@@ -113,7 +113,7 @@ The `PCB/` directory includes full electrical schematics for hardware inspection
 | :--- | :--- |
 | **Dimensions & Weight** | `158.6 × 143.9 × 285.8 mm` · `815 g` |
 | **Degrees of Freedom** | `15 DOF` |
-| **Servos** | `HX-08LCM` coreless magnetic-encoder serial bus servos (`8 kg·cm`, `0.06 s/60°`) + `HTS-01A` micro bus servo |
+| **Servos** | [`HX-08LCM`](https://www.hiwonder.com/products/hx-08lcm) coreless magnetic-encoder serial bus servos (`8 kg·cm`, `0.06 s/60°`) + [`HTS-01A`](https://www.hiwonder.com/collections/bus-servo) micro bus servo |
 | **Compute** | Quad-core `RK3566` Cortex-A55 (`1 TOPS NPU`, `1 GB RAM`, `32 GB microSD`) + `AT32` co-processor |
 | **Sensors** | `8 MP` IMX219 camera, dual `QMI8658` 6-axis IMUs, `TOF200C` (`VL53L0X`, up to `2 m`), mic &amp; speaker |
 | **Battery** | `7.4 V 2200 mAh 10C` LiPo + `8.4 V 2 A` charger |
