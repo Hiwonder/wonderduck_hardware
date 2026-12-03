@@ -26,7 +26,7 @@ This repository provides the open-source **3D mechanical structural files** and 
 Whether you want to print custom-colored outer shells, inspect internal dual-axis bearing clearances, design custom head/sensor mounts, or build peripheral expansions onto the RK3566 and power distribution boards, every file here matches the production hardware.
 
 > [!TIP]
-> Prefer to jump straight into training and Sim2Real without assembling hardware? WonderDuck also ships **100% pre-assembled and factory-calibrated** from the [Hiwonder Official Store](https://www.hiwonder.com/products/wonderduck) ([China Tmall Store](https://detail.tmall.com/item.htm?id=1098489279281)).
+> Prefer to jump straight into training and Sim2Real without assembling hardware? WonderDuck also ships **100% pre-assembled and factory-calibrated** from the [Hiwonder Official Store](https://www.hiwonder.com/products/wonderduck).
 
 ---
 
@@ -38,7 +38,7 @@ Whether you want to print custom-colored outer shells, inspect internal dual-axi
 | **Onboard Control Runtime** | **[Hiwonder/wonderduck](https://github.com/Hiwonder/wonderduck)** | Rust real-time control daemon (`robotd`), ONNX policy runner, servo bus & sensors |
 | **Web Console (Studio)** | **[Hiwonder/wonderduck_studio](https://github.com/Hiwonder/wonderduck_studio)** | Web UI (`:8090`) for calibration, action editing & ONNX deployment |
 | **RL Training Stack** | **[Hiwonder/wonderduck_rl](https://github.com/Hiwonder/wonderduck_rl)** | MuJoCo Warp PPO training (`mjlab` + `rsl_rl`), MJCF model & ONNX export |
-| **Online Simulator** | **[wonderrl.hiwonder.com](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)** | Quick browser try-out of built-in policies ([CN Mirror](https://wonderrl.hiwonder.com.cn/WonderDuck/Simulator/)) |
+| **Online Simulator** | **[wonderrl.hiwonder.com](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)** | Quick browser try-out of built-in policies |
 
 ---
 
