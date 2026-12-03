@@ -64,8 +64,8 @@
   </tr>
   <tr>
     <td align="center" width="34%">
-      <a href="https://hiwonder.com.cn/product-detail/HX08LCM.html"><img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-servos.jpg" alt="HX-08LCM 空心杯磁编码总线舵机" width="100%" /></a><br />
-      <sub><b><a href="https://hiwonder.com.cn/product-detail/HX08LCM.html">HX-08LCM 空心杯总线舵机</a></b></sub><br />
+      <a href="https://www.hiwonder.com/products/hx-08lcm"><img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-servos.jpg" alt="HX-08LCM 空心杯磁编码总线舵机" width="100%" /></a><br />
+      <sub><b><a href="https://www.hiwonder.com/products/hx-08lcm">HX-08LCM 空心杯总线舵机</a></b></sub><br />
       <sub>磁编码 · 8 kg·cm · 0.06 s/60° 钢齿</sub>
     </td>
     <td align="center" width="34%">
@@ -113,7 +113,7 @@
 | :--- | :--- |
 | **尺寸与重量** | `158.6 × 143.9 × 285.8 mm` · `815 g` |
 | **自由度** | `15 自由度` |
-| **关节舵机** | [`HX-08LCM`](https://hiwonder.com.cn/product-detail/HX08LCM.html) 空心杯磁编码智能总线舵机（`8 kg·cm`、`0.06 s/60°`）+ [`HTS-01A`](https://hiwonder.com.cn/product-detail/HTS-01A.html) 微型高速总线舵机 |
+| **关节舵机** | [`HX-08LCM`](https://www.hiwonder.com/products/hx-08lcm) 空心杯磁编码智能总线舵机（`8 kg·cm`、`0.06 s/60°`）+ [`HTS-01A`](https://www.hiwonder.com/products/hx-08lcm) 微型高速总线舵机 |
 | **计算平台** | 四核 `RK3566` Cortex-A55（`1 TOPS NPU`、`1 GB` 内存、`32 GB` microSD）+ `AT32` 协处理器 |
 | **传感器** | `800 万像素` IMX219 摄像头、双 `QMI8658` 六轴 IMU、`TOF200C` 测距（最远 `2 m`）、麦克风 & 扬声器 |
 | **电池与电源** | `7.4 V 2200 mAh 10C` 锂电池，标配 `8.4 V 2 A` 充电器 |
