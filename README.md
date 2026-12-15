@@ -11,7 +11,7 @@
 [![PCB Schematics](https://img.shields.io/badge/PCB-RK3566--EXP%20%2B%20PWR-green.svg)](#pcb-schematics)
 [![Main Repo](https://img.shields.io/badge/Software-Hiwonder%2Fwonderduck-black.svg)](https://github.com/Hiwonder/wonderduck)
 
-[**Buy Fully Assembled Kit**](https://www.hiwonder.com/products/wonderduck) · [**Main Software Repo**](https://github.com/Hiwonder/wonderduck) · [**RL Training Repo**](https://github.com/Hiwonder/wonderduck_rl) · [**Online Simulator**](https://wonderrl.hiwonder.com/WonderDuck/Simulator/) · [**Official Wiki**](https://wiki.hiwonder.com/projects/WonderDuck/en/latest/)
+[**Buy Fully Assembled Kit**](https://www.hiwonder.com/products/wonderduck?variant=44712030797911&utm_source=gi) · [**Main Software Repo**](https://github.com/Hiwonder/wonderduck) · [**RL Training Repo**](https://github.com/Hiwonder/wonderduck_rl) · [**Online Simulator**](https://wonderrl.hiwonder.com/WonderDuck/Simulator/) · [**Official Wiki**](https://wiki.hiwonder.com/projects/WonderDuck/en/latest/)
 
 **English** | [简体中文](README_zh.md)
 
@@ -26,7 +26,7 @@ This repository provides the open-source **3D mechanical structural files** and 
 Whether you want to print custom-colored outer shells, inspect internal dual-axis bearing clearances, design custom head/sensor mounts, or build peripheral expansions onto the RK3566 and power distribution boards, every file here matches the production hardware.
 
 > [!TIP]
-> Prefer to jump straight into training and Sim2Real without assembling hardware? WonderDuck also ships **100% pre-assembled and factory-calibrated** from the [Hiwonder Official Store](https://www.hiwonder.com/products/wonderduck) and [Amazon US](https://www.amazon.com/dp/B0HT3L5KDB).
+> Prefer to jump straight into training and Sim2Real without assembling hardware? WonderDuck also ships **100% pre-assembled and factory-calibrated** from the [Hiwonder Official Store](https://www.hiwonder.com/products/wonderduck?variant=44712030797911&utm_source=gi) and [Amazon US](https://www.amazon.com/dp/B0HT3L5KDB).
 
 ---
 
