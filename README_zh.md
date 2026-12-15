@@ -26,7 +26,7 @@
 无论是自行打印多色个性化外壳、检查双轴支撑关节装配尺寸、二次开发定制头部/外设扩展支架，还是研究 RK3566 主控与电源管理架构，本仓库均提供与出厂量产硬件一致的设计文件。
 
 > [!TIP]
-> 如果你希望直接上手强化学习训练与 Sim-to-Real 部署，WonderDuck **支持成品整机发货（出厂已完成组装与标定，无需自行拼装）**：[天猫官方店购买](https://detail.tmall.com/item.htm?id=1098489279281) · [海外官方商城](https://www.hiwonder.com/products/wonderduck?variant=44712030797911&utm_source=gi) · [Amazon US](https://www.amazon.com/dp/B0HT3L5KDB)。
+> 如果你希望直接上手强化学习训练与 Sim-to-Real 部署，WonderDuck **支持成品整机发货（出厂已完成组装与标定，无需自行拼装）**：[天猫官方店购买](https://detail.tmall.com/item.htm?id=1098489279281) · [国内产品官网](https://hiwonder.com.cn/product-detail/WonderDuck.html)。
 
 ---
 
@@ -38,7 +38,7 @@
 | **板端主控运行时** | **[Hiwonder/wonderduck](https://github.com/Hiwonder/wonderduck)** | Rust 实时主控守护进程 `robotd`、ONNX 策略推理与传感器驱动 |
 | **Web 控制台 (Studio)** | **[Hiwonder/wonderduck_studio](https://github.com/Hiwonder/wonderduck_studio)** | `:8090` 网页控制台、IMU 标定、舵机调试与 `.onnx` 部署 |
 | **强化学习训练工程** | **[Hiwonder/wonderduck_rl](https://github.com/Hiwonder/wonderduck_rl)** | MuJoCo Warp PPO 训练栈（`mjlab` + `rsl_rl`）、MJCF 与 ONNX 导出 |
-| **在线浏览器仿真器** | **[wonderrl.hiwonder.com.cn](https://wonderrl.hiwonder.com.cn/WonderDuck/Simulator/)** | 浏览器内快速体验内置动作策略（[海外英文版](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)） |
+| **在线浏览器仿真器** | **[wonderrl.hiwonder.com.cn](https://wonderrl.hiwonder.com.cn/WonderDuck/Simulator/)** | 浏览器内快速体验内置动作策略 |
 
 ---
 
@@ -64,8 +64,8 @@
   </tr>
   <tr>
     <td align="center" width="34%">
-      <a href="https://www.hiwonder.com/products/hx-08lcm"><img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-servos.jpg" alt="HX-08LCM 空心杯磁编码总线舵机" width="100%" /></a><br />
-      <sub><b><a href="https://www.hiwonder.com/products/hx-08lcm">HX-08LCM 空心杯总线舵机</a></b></sub><br />
+      <img src="https://raw.githubusercontent.com/Hiwonder/wonderduck/main/docs/media/hw-servos.jpg" alt="HX-08LCM 空心杯磁编码总线舵机" width="100%" /><br />
+      <sub><b>HX-08LCM 空心杯总线舵机</b></sub><br />
       <sub>磁编码 · 8 kg·cm · 0.06 s/60° 钢齿</sub>
     </td>
     <td align="center" width="34%">
@@ -113,7 +113,7 @@
 | :--- | :--- |
 | **尺寸与重量** | `158.6 × 143.9 × 285.8 mm` · `815 g` |
 | **自由度** | `15 自由度` |
-| **关节舵机** | [`HX-08LCM`](https://www.hiwonder.com/products/hx-08lcm) 空心杯磁编码智能总线舵机（`8 kg·cm`、`0.06 s/60°`）+ [`HTS-01A`](https://www.hiwonder.com/products/hx-08lcm) 微型高速总线舵机 |
+| **关节舵机** | `HX-08LCM` 空心杯磁编码智能总线舵机（`8 kg·cm`、`0.06 s/60°`）+ `HTS-01A` 微型高速总线舵机 |
 | **计算平台** | 四核 `RK3566` Cortex-A55（`1 TOPS NPU`、`1 GB` 内存、`32 GB` microSD）+ `AT32` 协处理器 |
 | **传感器** | `800 万像素` IMX219 摄像头、双 `QMI8658` 六轴 IMU、`TOF200C` 测距（最远 `2 m`）、麦克风 & 扬声器 |
 | **电池与电源** | `7.4 V 2200 mAh 10C` 锂电池，标配 `8.4 V 2 A` 充电器 |
